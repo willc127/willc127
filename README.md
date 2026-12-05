@@ -4,23 +4,15 @@
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="70%" valign="middle">
-      Software developer with hands-on experience in <strong>Angular</strong> and <strong>Python</strong>, working at the intersection of software engineering, data analysis, and scientific computing.
-      <ul>
-        <li>Build maintainable applications with clean code and a focus on performance</li>
-        <li>Apply statistical methods, data modeling, and Design of Experiments (DOE)</li>
-        <li>Explore data science and technology in the financial sector</li>
-        <li>Interested in sustainability-focused software solutions</li>
-        <li>Open to collaborating on projects involving Python, Angular, or data</li>
-      </ul>
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img width="220" src="./profile.gif" alt="Animated GIF" />
-    </td>
-  </tr>
-</table>
+<img align="right" height="260" src="https://64.media.tumblr.com/d98c7e0c53e1aaa8521ddcb31a421373/tumblr_nbyrlaLLDw1s141c3o1_r1_400.gif" alt="Animated GIF" />
+
+Software developer with hands-on experience in **Angular** and **Python**, working at the intersection of software engineering, data analysis, and scientific computing.
+
+- Build maintainable applications with clean code and a focus on performance
+- Apply statistical methods, data modeling, and Design of Experiments (DOE)
+- Explore data science and technology in the financial sector
+- Interested in sustainability-focused software solutions
+- Open to collaborating on projects involving Python, Angular, or data
 
 ## Tech Stack
 
